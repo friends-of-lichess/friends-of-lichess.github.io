@@ -12,10 +12,11 @@ Lichess.org, the free chess platform operated by Association Lichess in France.
 
 ## How contributions are used
 
-Contributions are tax-deductible to the extent allowed by law. Friends of
-Lichess retains full discretion and control over the use of all donated funds,
-and donations cannot be earmarked for any specific organization. All grants are
-approved by our Board of Directors in furtherance of our charitable purposes.
+Contributions are tax-deductible (Internal Revenue Code §170) to the extent
+allowed by law. Friends of Lichess retains full discretion and control over the
+use of all donated funds, and donations cannot be earmarked for any specific
+organization. All grants are approved by our Board of Directors in furtherance
+of our charitable purposes.
 
 ## Questions
 
