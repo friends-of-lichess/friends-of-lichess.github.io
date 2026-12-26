@@ -10,6 +10,9 @@ Lichess.org, the free chess platform operated by Association Lichess in France.
 
 {{< donate-button >}}
 
+Before you give, see our [state disclosures]({{< relref "state-disclosures" >}}),
+including the notice for Florida donors.
+
 ## How contributions are used
 
 Contributions are tax-deductible (Internal Revenue Code §170) to the extent
@@ -39,8 +42,6 @@ and we'll help.
 ## About Friends of Lichess
 
 Friends of Lichess, Inc. is a Massachusetts nonprofit corporation and a
-501(c)(3) organization (EIN 33-1496513). Mailing address: 82 Wendell Ave,
-Suite 100, Pittsfield, MA 01201. A description of our programs and
-information about our revenues and expenses, including administration and
-fundraising costs, are available by contacting us at that address or at
-[donations@friendsoflichess.org](mailto:donations@friendsoflichess.org).
+501(c)(3) organization (EIN 33-1496513). Our mailing address, how to request
+financial information, and state-specific notices are on our
+[state disclosures]({{< relref "state-disclosures" >}}) page.
