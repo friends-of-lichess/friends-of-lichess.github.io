@@ -25,8 +25,8 @@ of our charitable purposes.
 
 ### Is my contribution tax-deductible?
 
-Yes, to the extent allowed by law. You'll receive an emailed receipt for your
-records.
+For US taxpayers, yes, to the extent allowed by law. You'll receive an emailed
+receipt for your records.
 
 ### Will my contribution show up on my lichess.org account?
 
