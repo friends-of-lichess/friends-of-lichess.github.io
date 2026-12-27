@@ -13,4 +13,4 @@ Friends of Lichess, Inc. is a 501(c)(3) public charity whose mission is to promo
 
 * **Education:** Supporting the use of chess as an educational tool.
 * **Awareness:** Increasing public awareness of the game of chess.
-* **Grants:** Making grants to qualifying charitable organizations, currently including Lichess.org, the free chess platform operated by Association Lichess in France.
+* **Grants:** Planning grants to qualifying charitable organizations, including Lichess.org, the free chess platform operated by Association Lichess in France.

@@ -4,8 +4,8 @@ description: "Support Friends of Lichess, a 501(c)(3) public charity promoting e
 ---
 
 Friends of Lichess, Inc. is a 501(c)(3) public charity (EIN 33-1496513) whose
-mission is to promote education and awareness of the game of chess. We do this
-by making grants to qualifying charitable organizations, currently including
+mission is to promote education and awareness of the game of chess. Our plan is
+to do this by making grants to qualifying charitable organizations, including
 Lichess.org, the free chess platform operated by Association Lichess in France.
 
 {{< donate-button >}}
