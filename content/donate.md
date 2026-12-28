@@ -3,7 +3,7 @@ title: "Donate"
 description: "Support Friends of Lichess, a 501(c)(3) public charity promoting education and awareness of the game of chess."
 ---
 
-Friends of Lichess, Inc. is a 501(c)(3) public charity (EIN 33-1496513) whose
+Friends of Lichess, Inc. is a 501(c)(3) public charity (EIN {{% param "org_data.ein" %}}) whose
 mission is to promote education and awareness of the game of chess. Our plan is
 to do this by making grants to qualifying charitable organizations, including
 Lichess.org, the free chess platform operated by Association Lichess in France.
@@ -42,6 +42,6 @@ and we'll help.
 ## About Friends of Lichess
 
 Friends of Lichess, Inc. is a Massachusetts nonprofit corporation and a
-501(c)(3) organization (EIN 33-1496513). Our mailing address, how to request
+501(c)(3) organization (EIN {{% param "org_data.ein" %}}). Our mailing address, how to request
 financial information, and state-specific notices are on our
 [state disclosures]({{< relref "state-disclosures" >}}) page.

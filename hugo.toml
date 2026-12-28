@@ -30,6 +30,8 @@ theme = 'ananke'
     stripe_payment_link = "https://donate.stripe.com/fZu5kC5a6ab82xj3i1cjS00"
     stripe_buy_button_id = "buy_btn_1UGSIFCjqxnM41Pr1JlBOAbC"
     stripe_publishable_key = "pk_live_51UGRGWCjqxnM41Prd8TAIGsZdApJuVMUN329xrD1i88WZFn0A5XWEcgVgMgKy7OxTuQQLG1jTK9dPdKnjDBXKksi00PciO45Ab"
+  [params.org_data]
+    ein = "33-1496513"
 
 [caches]
   [caches.images]
