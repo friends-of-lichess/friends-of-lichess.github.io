@@ -3,7 +3,7 @@ title: "State Disclosures"
 description: "Disclosures for donors to Friends of Lichess, Inc."
 ---
 
-Friends of Lichess, Inc. is a Massachusetts nonprofit corporation and a
+{{% param "org_data.name" %}} is a Massachusetts nonprofit corporation and a
 501(c)(3) public charity (EIN {{% param "org_data.ein" %}}). Our mission is to promote education
 and awareness of the game of chess. Mailing address: 82 Wendell Ave, Suite 100,
 Pittsfield, MA 01201. Email:

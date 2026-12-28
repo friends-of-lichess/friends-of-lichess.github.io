@@ -94,5 +94,5 @@ update the date above.
 
 ## Contact
 
-Friends of Lichess, Inc., 82 Wendell Ave, Suite 100, Pittsfield, MA 01201\
+{{% param "org_data.name" %}}, 82 Wendell Ave, Suite 100, Pittsfield, MA 01201\
 [donations@friendsoflichess.org](mailto:donations@friendsoflichess.org)

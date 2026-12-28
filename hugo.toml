@@ -31,6 +31,7 @@ theme = 'ananke'
     stripe_buy_button_id = "buy_btn_1UGSIFCjqxnM41Pr1JlBOAbC"
     stripe_publishable_key = "pk_live_51UGRGWCjqxnM41Prd8TAIGsZdApJuVMUN329xrD1i88WZFn0A5XWEcgVgMgKy7OxTuQQLG1jTK9dPdKnjDBXKksi00PciO45Ab"
   [params.org_data]
+    name = "Friends of Lichess, Inc."
     ein = "33-1496513"
 
 [caches]

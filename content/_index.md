@@ -7,7 +7,7 @@ cta:
   href: "/donate/"
 ---
 
-Friends of Lichess, Inc. is a 501(c)(3) public charity whose mission is to promote education and awareness of the game of chess. We believe that everyone should have access to high-quality chess tools and resources, forever, without barriers.
+{{% param "org_data.name" %}} is a 501(c)(3) public charity whose mission is to promote education and awareness of the game of chess. We believe that everyone should have access to high-quality chess tools and resources, forever, without barriers.
 
 ## Our Mission
 
